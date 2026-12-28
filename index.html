@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Connor Ary — camera operator and assistant camera based in Orlando, Florida. Commercial, narrative, and documentary work, including the feature documentary Roots Below: The Story of Island Pond Cemetery, now in production. Very knowledgeable with Sony, RED, DJI, and ARRI camera ecosystems, including Sony and RED lens lineups and cinema lenses." />
+<meta name="description" content="Connor Ary — camera operator and assistant camera based in Orlando, Florida. Commercial, narrative, and documentary work, including the feature documentary Roots Below: The Story of Island Pond Cemetery, now in production. Very knowledgeable with Sony, RED, DJI, and ARRI camera ecosystems, including Sony and RED lens lineups and cinema lenses. Loves filming in low-light settings." />
 <link rel="icon" href="data:," />
 <title>Connor Ary — Camera Operator / Assistant Camera</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -174,6 +174,34 @@
   }
   .production-line strong{color:var(--ink);font-weight:500}
 
+  /* ---------- low light ---------- */
+  .lowlight{
+    border-top:1px solid var(--line);
+    background:
+      radial-gradient(760px 420px at 82% 18%,rgba(38,84,196,.18),rgba(38,84,196,0) 64%),
+      var(--bg);
+  }
+  .lowlight-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+  @media (min-width:900px){.lowlight-grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+  .lowlight-copy p{color:var(--muted);font-size:19px;line-height:1.65;margin:0 0 22px;max-width:560px}
+  .lowlight-copy p strong{color:var(--ink);font-weight:600}
+  .lowlight-meta{
+    display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:30px;padding-top:18px;
+    border-top:1px solid var(--line);
+    font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+  }
+  .lowlight-meta strong{color:var(--ink);font-weight:500}
+  .lowlight-frame{
+    position:relative;background:#000;border:1px solid var(--line);
+    width:min(100%,380px);margin-inline:auto;
+  }
+  .lowlight-frame video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+  .lowlight-caption{
+    width:min(100%,380px);margin:14px auto 0;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;
+    text-transform:uppercase;color:var(--faint);text-align:center;
+  }
+
   /* ---------- narrative ---------- */
   .narrative{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .narrative-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:start}
@@ -227,8 +255,19 @@
   }
 
   /* ---------- about / systems ---------- */
-  .about-grid{display:grid;grid-template-columns:1fr;gap:44px}
-  @media (min-width:900px){.about-grid{grid-template-columns:1.2fr 1fr;gap:64px}}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:40px}
+  @media (min-width:1024px){.about-grid{grid-template-columns:.9fr 1.15fr 1fr;gap:48px;align-items:start}}
+  .portrait{margin:0;width:min(100%,400px)}
+  @media (min-width:1024px){.portrait{width:100%}}
+  .portrait img{
+    width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;
+    background:#000;border:1px solid var(--line);
+  }
+  .portrait figcaption{
+    width:auto;margin:12px 0 0;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;
+    text-transform:uppercase;color:var(--faint);
+  }
   .about-copy{font-size:20px;line-height:1.6;color:#ddd8ce;margin:0;max-width:620px}
   .about-copy strong{color:var(--ink)}
   .systems h3,.about-block h3{
@@ -269,7 +308,7 @@
     font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
 
   @media print{
-    .nav,.hero-actions,.embed,.work-grid{display:none!important}
+    .nav,.hero-actions,.embed,.work-grid,.lowlight-frame{display:none!important}
     body{background:#fff;color:#111}
     .hero-media{display:none}
     .hero-inner{padding:24px 0}
@@ -381,6 +420,35 @@
         <span>Client <strong>Sinclair Broadcast Group</strong></span>
         <span>Location <strong>Fort Lauderdale / Miami, FL</strong></span>
         <span>Role <strong>Camera Operator / Assistant Camera</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Low light -->
+  <section class="lowlight" id="low-light" aria-labelledby="low-light-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="low-light-heading">Low Light</h2>
+        <span class="section-tag">Blue Light Testing · Vertical reel</span>
+      </div>
+      <div class="lowlight-grid">
+        <div class="lowlight-copy">
+          <p><strong>I love filming in low-light settings</strong> — shaping mood with practicals and colored light, like this blue-light test.</p>
+          <p>Night work, moody interiors, and scenes lit by what's in the room: that's where I like to be behind the camera.</p>
+          <div class="lowlight-meta">
+            <span>Reel <strong>Blue Light Testing</strong></span>
+            <span>Format <strong>Vertical · 0:15</strong></span>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <div class="lowlight-frame">
+            <video controls playsinline preload="metadata" poster="assets/asset-10.jpg"
+                   aria-label="Blue Light Testing — vertical low-light reel, 15 seconds">
+              <source src="assets/asset-11.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <figcaption class="lowlight-caption">Blue Light Testing</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -498,6 +566,11 @@
         <span class="section-tag">Based in Orlando, Florida — available for productions nationwide</span>
       </div>
       <div class="about-grid">
+        <figure class="portrait">
+          <img src="assets/asset-12.jpg" width="1440" height="1920" loading="lazy"
+               alt="Portrait of Connor Ary wearing a red cap and glasses against a black background" />
+          <figcaption>Photo: Manticore Media</figcaption>
+        </figure>
         <div class="about-block">
           <p class="about-copy">I'm Connor Ary, a director of photography, camera operator, and assistant camera based in Orlando, Florida. I film throughout Florida and nationwide. My work spans commercial, narrative, and documentary production, from studio commercial shoots to a feature documentary currently in production. I'm very knowledgeable with Sony, RED, DJI, and ARRI camera ecosystems, including Sony and RED lens lineups and cinema lenses.</p>
         </div>
@@ -584,7 +657,7 @@
 
   // Only one Selected Work clip plays at a time.
   (function () {
-    var videos = document.querySelectorAll(".clip-frame video");
+    var videos = document.querySelectorAll(".clip-frame video, .lowlight-frame video");
     videos.forEach(function (video) {
       video.addEventListener("play", function () {
         videos.forEach(function (other) {
