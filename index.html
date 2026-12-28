@@ -9,7 +9,7 @@
 <title>Connor Ary — Camera Operator / Assistant Camera</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#0a0a0b;
@@ -21,7 +21,7 @@
     --red-bright:#f04a52;
     --line:rgba(242,239,233,.14);
     --line-strong:rgba(242,239,233,.32);
-    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+    --label:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
     --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
     --display:"Oswald","Archivo",system-ui,sans-serif;
   }
@@ -65,7 +65,7 @@
   .nav-name span{color:var(--red-bright)}
   .nav-links{display:flex;gap:4px;align-items:center}
   .nav-links a{
-    text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.12em;
+    text-decoration:none;font-family:var(--label);font-size:12px;font-weight:500;letter-spacing:.09em;
     text-transform:uppercase;color:var(--muted);padding:12px 10px;min-height:44px;
     display:inline-flex;align-items:center;
   }
@@ -106,7 +106,7 @@
   @media (min-width:760px){.hero-inner{padding:118px 0 96px}}
   .slate{
     display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;
-    font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    font-family:var(--label);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);
     margin:0 0 26px;
   }
   .slate .dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
@@ -125,7 +125,7 @@
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
   .btn{
     display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:13px 22px;
-    font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    font-family:var(--label);font-size:13px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;
     text-decoration:none;border:1px solid var(--line-strong);color:var(--ink);
     transition:background .18s ease,border-color .18s ease;
   }
@@ -137,9 +137,9 @@
   .hero-meta{
     display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:52px;padding-top:20px;
     border-top:1px solid var(--line);
-    font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    font-family:var(--label);font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);
   }
-  .hero-meta strong{display:block;color:var(--ink);font-weight:500;margin-top:3px;letter-spacing:.1em}
+  .hero-meta strong{display:block;color:var(--ink);font-weight:500;margin-top:3px;letter-spacing:.07em}
 
   /* ---------- sections ---------- */
   section{padding:72px 0}
@@ -149,7 +149,7 @@
     font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.06em;
     font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0;
   }
-  .section-tag{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+  .section-tag{font-family:var(--label);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
   .section-intro{max-width:680px;color:var(--muted);margin:0 0 40px;font-size:17px}
   .section-intro strong{color:var(--ink);font-weight:600}
 
@@ -165,19 +165,19 @@
   .clip-frame video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
   .clip-index{
     position:absolute;top:12px;left:12px;z-index:2;pointer-events:none;
-    font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:#fff;
+    font-family:var(--label);font-size:11px;letter-spacing:.13em;color:#fff;
     background:rgba(10,10,11,.62);padding:5px 9px;border:1px solid rgba(255,255,255,.22);
   }
   figcaption{width:min(100%,400px);margin:16px auto 0}
   @media (min-width:760px){figcaption{width:100%}}
   figcaption h3{font-family:var(--display);font-weight:500;font-size:20px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 5px;line-height:1.2}
   figcaption p{margin:0;color:var(--muted);font-size:15px}
-  figcaption .dur{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase}
+  figcaption .dur{font-family:var(--label);font-size:12px;letter-spacing:.11em;color:var(--faint);text-transform:uppercase}
 
   .production-line{
     margin-top:48px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
     display:flex;flex-wrap:wrap;gap:8px 40px;
-    font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+    font-family:var(--label);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);
   }
   .production-line strong{color:var(--ink);font-weight:500}
 
@@ -194,7 +194,7 @@
   .lowlight-meta{
     display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:26px;padding-top:18px;
     border-top:1px solid var(--line);
-    font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+    font-family:var(--label);font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--faint);
   }
   .lowlight-meta strong{color:var(--ink);font-weight:500}
   /* Theater mode: horizontal 16:9 footage filling the frame edge to edge. */
@@ -211,7 +211,7 @@
   .lowlight-frame video{z-index:1}
   .lowlight-caption{
     width:min(100%,1080px);margin:14px auto 0;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;
+    font-family:var(--label);font-size:11.5px;letter-spacing:.12em;
     text-transform:uppercase;color:var(--faint);text-align:center;
   }
 
@@ -231,15 +231,15 @@
     display:flex;justify-content:space-between;gap:24px;padding:12px 0;
     border-bottom:1px solid var(--line);font-size:15px;
   }
-  .spec-list dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+  .spec-list dt{font-family:var(--label);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);padding-top:3px}
   .spec-list dd{margin:0;text-align:right;font-weight:500}
   .press-line{
-    font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    font-family:var(--label);font-size:12px;letter-spacing:.11em;text-transform:uppercase;
     color:var(--ink);margin:0 0 18px;line-height:1.7;
   }
   .press-line span{color:var(--faint);display:block}
   .doc-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-  .doc-ig{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .doc-ig{font-family:var(--label);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
   .doc-ig strong{color:var(--ink);font-weight:500}
 
   /* ---------- credits ---------- */
@@ -255,16 +255,16 @@
   .credit-head{
     display:none;grid-template-columns:2.2fr 1.5fr 1.2fr .5fr;gap:28px;
     padding:14px 0;border-bottom:1px solid var(--line);
-    font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);
+    font-family:var(--label);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
   }
   .credit-title{font-family:var(--display);font-weight:500;font-size:23px;letter-spacing:.03em;text-transform:uppercase;line-height:1.2}
   .credit-title small{display:block;font-family:var(--sans);font-size:14.5px;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:400;margin-top:5px;line-height:1.45}
   .credit-role{font-weight:600}
   .credit-type,.credit-year{color:var(--muted)}
-  .credit-year{font-family:var(--mono);font-size:14px}
+  .credit-year{font-family:var(--label);font-size:14px}
   @media (max-width:759px){
     .credit-role,.credit-type,.credit-year{font-size:15.5px}
-    .credit-year{order:-1;color:var(--red-bright);letter-spacing:.14em}
+    .credit-year{order:-1;color:var(--red-bright);letter-spacing:.08em}
   }
 
   /* ---------- about / systems ---------- */
@@ -278,7 +278,7 @@
   }
   .portrait figcaption{
     width:auto;margin:12px 0 0;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;
+    font-family:var(--label);font-size:11.5px;letter-spacing:.12em;
     text-transform:uppercase;color:var(--faint);
   }
   .portrait figcaption a{
@@ -290,7 +290,7 @@
   .about-copy{font-size:20px;line-height:1.6;color:#ddd8ce;margin:0;max-width:620px}
   .about-copy strong{color:var(--ink)}
   .systems h3,.about-block h3{
-    font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    font-family:var(--label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
     color:var(--faint);font-weight:500;margin:0 0 16px;
   }
   .system-row{
@@ -301,7 +301,7 @@
   .system-name{font-family:var(--display);font-weight:500;font-size:30px;letter-spacing:.05em;text-transform:uppercase;line-height:1}
   .system-detail{text-align:right;min-width:0}
   .system-models{
-    display:block;font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;
+    display:block;font-family:var(--label);font-size:13.5px;letter-spacing:.04em;
     color:var(--ink);line-height:1.65;margin-bottom:7px;
   }
   .system-note{display:block;color:var(--muted);font-size:14.5px;text-align:right}
@@ -325,12 +325,12 @@
   .contact-email:hover{color:var(--red-bright)}
   .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
   .contact-rows{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:40px;
-    font-family:var(--mono);font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+    font-family:var(--label);font-size:12.5px;letter-spacing:.10em;text-transform:uppercase;color:var(--muted)}
   .contact-rows strong{display:block;color:var(--ink);font-weight:500;margin-top:4px;font-size:14px}
 
   footer{border-top:1px solid var(--line);padding:28px 0 40px}
   .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 28px;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
+    font-family:var(--label);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
   .footer-resume{
     display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 2px;
     color:var(--muted);text-decoration:none;
