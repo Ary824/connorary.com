@@ -42,6 +42,12 @@
   a:focus-visible,button:focus-visible,video:focus-visible{
     outline:2px solid var(--red-bright);outline-offset:3px;
   }
+  .credit-link{
+    color:inherit;text-decoration:none;
+    border-bottom:1px solid var(--line-strong);padding-bottom:1px;
+    transition:color .18s ease,border-color .18s ease;
+  }
+  .credit-link:hover{color:var(--ink);border-bottom-color:var(--red)}
   .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
   @media (min-width:760px){.wrap{width:min(1180px,100% - 72px)}}
 
@@ -520,9 +526,9 @@
         </div>
         <div class="narrative-copy">
           <h3>Comedy Revenge: A Terrifier Short</h3>
-          <p>A fan-made Terrifier horror short directed by Josiah Nobles. Connor shot it as camera operator and co-edited the finished film.</p>
+          <p>A fan-made Terrifier horror short directed by <a class="credit-link" href="https://www.instagram.com/afilmbyjosiah" target="_blank" rel="noopener">Josiah Nobles</a>. Connor shot it as camera operator and co-edited the finished film.</p>
           <dl class="spec-list">
-            <div><dt>Director</dt><dd>Josiah Nobles</dd></div>
+            <div><dt>Director</dt><dd><a class="credit-link" href="https://www.instagram.com/afilmbyjosiah" target="_blank" rel="noopener">Josiah Nobles</a></dd></div>
             <div><dt>Role</dt><dd>Camera Operator / Editor</dd></div>
             <div><dt>Type</dt><dd>Horror short film</dd></div>
             <div><dt>Year</dt><dd>2026</dd></div>
@@ -562,7 +568,7 @@
         </div>
         <div class="credit-row">
           <div class="credit-title">Comedy Revenge: A Terrifier Short
-            <small>Fan-made horror short, directed by Josiah Nobles.</small>
+            <small>Fan-made horror short, directed by <a class="credit-link" href="https://www.instagram.com/afilmbyjosiah" target="_blank" rel="noopener">Josiah Nobles</a>.</small>
           </div>
           <div class="credit-role">Camera Operator / Editor</div>
           <div class="credit-type">Horror short film</div>
