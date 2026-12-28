@@ -89,8 +89,12 @@
   @media (max-width:640px){
     .nav-links a:not(.nav-contact){display:none}
     .nav-inner{gap:10px}
-    .nav-name{font-size:11px;letter-spacing:.09em}
-    .nav-links a.nav-contact{padding:10px}
+    .nav-name{font-size:9.5px;letter-spacing:.05em}
+    .nav-links a.nav-contact{padding:9px 10px;font-size:11px}
+  }
+  @media (max-width:380px){
+    .nav-name{font-size:8.5px;letter-spacing:.03em}
+    .nav-links a.nav-contact{padding:8px;font-size:10.5px}
   }
 
   /* ---------- hero ---------- */
@@ -334,6 +338,7 @@
   }
 
   /* ---------- about / systems ---------- */
+  #about{scroll-margin-top:58px}
   .about-grid{display:grid;grid-template-columns:1fr;gap:40px}
   @media (min-width:1024px){.about-grid{grid-template-columns:.9fr 1.15fr 1fr;gap:48px;align-items:start}}
   .portrait{margin:0;width:min(100%,400px)}
@@ -423,11 +428,11 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <span class="nav-name"><a href="#top">Connor Ary <span>/</span> Camera</a> <span>/</span> <a class="nav-onset" href="#on-set">On Set</a></span>
+    <span class="nav-name"><a href="#top">Connor Ary <span>/</span> Camera</a> <span>/</span> <a class="nav-onset" href="#on-set">On Set</a> <span>/</span> <a class="nav-onset" href="#about">About Me</a></span>
     <nav class="nav-links" aria-label="Portfolio">
       <a href="#work">Work</a>
       <a href="#credits">Credits</a>
-      <a href="#about">About</a>
+      <a href="#about">About Me</a>
       <a class="nav-contact" href="#contact">Contact</a>
     </nav>
   </div>
@@ -661,11 +666,11 @@
     </div>
   </section>
 
-  <!-- About / systems -->
+  <!-- About Me / systems -->
   <section id="about" aria-labelledby="about-heading" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="about-heading">About</h2>
+        <h2 id="about-heading">About Me</h2>
         <span class="section-tag">Based in Orlando, Florida — available for productions nationwide</span>
       </div>
       <div class="about-grid">
