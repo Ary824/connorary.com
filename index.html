@@ -124,6 +124,22 @@
   }
   .hero-inner{position:relative;padding:76px 0 64px}
   @media (min-width:760px){.hero-inner{padding:118px 0 96px}}
+  /* Doomsday Ready portrait: above the location line on mobile,
+     a still-like card beside the headline on desktop. */
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:32px}
+  .hero-text{min-width:0}
+  .hero-photo{margin:0;width:min(78vw,320px)}
+  .hero-photo img{
+    width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#fff;
+    border:1px solid var(--line-strong);
+    box-shadow:10px 10px 0 rgba(216,35,47,.85),0 30px 80px rgba(0,0,0,.55);
+  }
+  @media (max-width:759px){.hero-inner{padding-top:44px}}
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start}
+    .hero-text{order:1}
+    .hero-photo{order:2;width:340px;margin-top:6px}
+  }
   .slate{
     display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;
     font-family:var(--label);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);
@@ -141,6 +157,7 @@
     font-size:clamp(14px,2.3vw,20px);line-height:1.45;margin:0 0 18px;max-width:920px;
   }
   .role em{font-style:normal;color:var(--red-bright)}
+  .role span{white-space:nowrap}
   .hero-copy{max-width:560px;color:#d8d3c9;font-size:18px;margin:0 0 34px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
   .btn{
@@ -421,7 +438,7 @@
   .footer-resume .dl{width:13px;height:13px;flex:none}
 
   @media print{
-    .nav,.hero-actions,.contact-actions,.footer-resume,.embed,.work-grid,.lowlight-frame,.lightbox{display:none!important}
+    .nav,.hero-photo,.hero-actions,.contact-actions,.footer-resume,.embed,.work-grid,.lowlight-frame,.lightbox{display:none!important}
     body{background:#fff;color:#111}
     .hero-media{display:none}
     .hero-inner{padding:24px 0}
@@ -457,14 +474,22 @@
       </video>
     </div>
     <div class="wrap hero-inner">
-      <p class="slate"><span class="dot" aria-hidden="true"></span> Based in Orlando, Florida. Available for productions throughout Florida and nationwide.</p>
-      <h1>Connor<span class="thin">Ary</span></h1>
-      <p class="role">Director of Photography <em>|</em> Camera Operator <em>|</em> Assistant Camera</p>
-      <p class="hero-copy">Commercial, documentary, and narrative cinematography. Experienced across commercial productions, feature documentaries, and independent narrative films, with hands-on experience in camera operation, assistant camera work, and post-production.</p>
-      <div class="hero-actions">
-        <a class="btn btn-solid" href="#work"><span class="play" aria-hidden="true"></span> Watch the work</a>
-        <a class="btn" href="mailto:connoraryfilm@gmail.com">connoraryfilm@gmail.com</a>
-        <a class="btn" href="assets/connor-ary-resume.pdf" download="Connor-Ary-Resume.pdf"><svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg> Download Resume (PDF)</a>
+      <div class="hero-grid">
+        <figure class="hero-photo">
+          <img src="assets/asset-21.jpg" width="800" height="1000" decoding="async" fetchpriority="high"
+               alt="Connor Ary in a green hoodie and red cap holding a camera rig against a white background" />
+        </figure>
+        <div class="hero-text">
+          <p class="slate"><span class="dot" aria-hidden="true"></span> Based in Orlando, Florida. Available nationwide.</p>
+          <h1>Connor<span class="thin">Ary</span></h1>
+          <p class="role"><span>Director of Photography</span> <span><em>|</em> Camera Operator</span> <span><em>|</em> Assistant Camera</span></p>
+          <p class="hero-copy">Commercial, documentary, and narrative cinematography. Experienced across commercial productions, feature documentaries, and independent narrative films, with hands-on experience in camera operation, assistant camera work, and post-production.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#work"><span class="play" aria-hidden="true"></span> Watch the work</a>
+            <a class="btn" href="mailto:connoraryfilm@gmail.com">connoraryfilm@gmail.com</a>
+            <a class="btn" href="assets/connor-ary-resume.pdf" download="Connor-Ary-Resume.pdf"><svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg> Download Resume (PDF)</a>
+          </div>
+        </div>
       </div>
       <div class="hero-meta">
         <span>Based<strong>Orlando, Florida</strong></span>
