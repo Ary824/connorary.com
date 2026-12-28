@@ -215,6 +215,56 @@
     text-transform:uppercase;color:var(--faint);text-align:center;
   }
 
+  /* ---------- on set gallery ---------- */
+  .onset{border-top:1px solid var(--line)}
+  .onset-grid{columns:2;column-gap:14px}
+  @media (min-width:760px){.onset-grid{columns:3;column-gap:22px}}
+  .onset-item{
+    position:relative;display:block;width:100%;margin:0 0 14px;padding:0;
+    break-inside:avoid;background:#000;border:1px solid var(--line);
+    cursor:zoom-in;overflow:hidden;text-align:left;
+    transition:border-color .18s ease;
+  }
+  @media (min-width:760px){.onset-item{margin-bottom:22px}}
+  .onset-item img{width:100%;height:auto;transition:transform .35s ease}
+  .onset-item:hover,.onset-item:focus-visible{border-color:var(--red)}
+  .onset-item:hover img{transform:scale(1.025)}
+  .onset-index{
+    position:absolute;top:12px;left:12px;z-index:2;pointer-events:none;
+    font-family:var(--label);font-size:11px;letter-spacing:.13em;color:#fff;
+    background:rgba(10,10,11,.62);padding:5px 9px;border:1px solid rgba(255,255,255,.22);
+  }
+
+  /* ---------- lightbox ---------- */
+  .lightbox{
+    border:0;padding:0;background:transparent;color:var(--ink);
+    width:100%;max-width:100%;height:100%;max-height:100%;
+  }
+  .lightbox::backdrop{background:rgba(5,5,6,.94)}
+  .lightbox-stage{
+    height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:14px;padding:20px 16px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  }
+  .lightbox-frame{position:relative;min-height:0;display:flex}
+  .lightbox-img{
+    max-width:min(100%,720px);max-height:calc(100dvh - 150px);
+    width:auto;height:auto;object-fit:contain;background:#000;
+    border:1px solid var(--line-strong);box-shadow:0 30px 80px rgba(0,0,0,.6);
+  }
+  .lightbox-bar{display:flex;align-items:center;gap:10px}
+  .lightbox-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-width:50px;min-height:50px;padding:12px 16px;cursor:pointer;
+    font-family:var(--label);font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+    background:rgba(17,17,19,.9);color:var(--ink);border:1px solid var(--line-strong);
+    transition:background .18s ease,border-color .18s ease;
+  }
+  .lightbox-btn:hover{border-color:var(--red);background:rgba(216,35,47,.14)}
+  .lightbox-count{
+    font-family:var(--label);font-size:12px;letter-spacing:.14em;color:var(--muted);
+    min-width:64px;text-align:center;
+  }
+
   /* ---------- narrative ---------- */
   .narrative{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .narrative-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:start}
@@ -341,7 +391,7 @@
   .footer-resume .dl{width:13px;height:13px;flex:none}
 
   @media print{
-    .nav,.hero-actions,.contact-actions,.footer-resume,.embed,.work-grid,.lowlight-frame{display:none!important}
+    .nav,.hero-actions,.contact-actions,.footer-resume,.embed,.work-grid,.lowlight-frame,.lightbox{display:none!important}
     body{background:#fff;color:#111}
     .hero-media{display:none}
     .hero-inner{padding:24px 0}
@@ -373,7 +423,7 @@
     <div class="hero-media" aria-hidden="true">
       <img src="assets/asset-1.jpg" alt="" />
       <video id="hero-loop" autoplay muted loop playsinline preload="auto"
-             poster="assets/asset-2.jpg" tabindex="-1" disablepictureinpicture>
+             poster="assets/asset-1.jpg" tabindex="-1" disablepictureinpicture>
         <source src="assets/asset-3.mp4" type="video/mp4" />
       </video>
     </div>
@@ -409,9 +459,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">01</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-5.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-4.jpg"
                    aria-label="Eyes locked before every snap — sports commercial clip, 19 seconds">
-              <source src="assets/asset-6.mp4" type="video/mp4" />
+              <source src="assets/asset-5.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -423,9 +473,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">02</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-7.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-6.jpg"
                    aria-label="Hands down, lights on — sports commercial clip, 22 seconds">
-              <source src="assets/asset-8.mp4" type="video/mp4" />
+              <source src="assets/asset-7.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -437,9 +487,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">03</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-9.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-8.jpg"
                    aria-label="Inside the grade — a look inside the grade on the sports commercial, 15 seconds">
-              <source src="assets/asset-10.mp4" type="video/mp4" />
+              <source src="assets/asset-9.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -476,9 +526,9 @@
         </div>
         <figure class="lowlight-figure">
           <div class="lowlight-frame">
-            <img class="lowlight-poster" src="assets/asset-11.jpg" alt="" aria-hidden="true" />
+            <img class="lowlight-poster" src="assets/asset-10.jpg" alt="" aria-hidden="true" />
             <video id="lowlight-loop" autoplay muted loop playsinline preload="auto"
-                   poster="assets/asset-12.jpg" tabindex="-1" disablepictureinpicture
+                   poster="assets/asset-10.jpg" tabindex="-1" disablepictureinpicture
                    aria-label="Blue Light Testing — horizontal low-light reel, 15 seconds">
               <source src="assets/asset-13.mp4" type="video/mp4" />
             </video>
@@ -488,6 +538,68 @@
       </div>
     </div>
   </section>
+
+  <!-- On Set gallery -->
+  <section class="onset" id="on-set" aria-labelledby="on-set-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="on-set-heading">On Set</h2>
+        <span class="section-tag">Behind the camera · Tap a photo to view larger</span>
+      </div>
+      <div class="onset-grid">
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor on set beside a cinema camera at an indoor sports shoot">
+          <span class="onset-index">01</span>
+          <img src="assets/asset-3.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+               alt="Connor seated beside a cinema camera on set at an indoor sports shoot, with players and haze under a bright light behind him" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor operating a cinema camera on a dolly">
+          <span class="onset-index">02</span>
+          <img src="assets/asset-15.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+               alt="Connor operating a cinema camera mounted on a dolly on set" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor filming with a camera on a tripod">
+          <span class="onset-index">03</span>
+          <img src="assets/asset-16.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+               alt="Connor in a red cap filming with a camera on a tripod, seen from behind" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor with a crew member behind a tripod camera in a hallway">
+          <span class="onset-index">04</span>
+          <img src="assets/asset-17.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+               alt="Connor in a red cap standing with a crew member behind a tripod camera in a hallway on set" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor filming on set with a costumed performer in the foreground">
+          <span class="onset-index">05</span>
+          <img src="assets/asset-18.jpg" width="1080" height="1919" loading="lazy" decoding="async"
+               alt="Connor filming with a tripod camera on set as a costumed performer stands in the foreground" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor adjusting a studio light on set">
+          <span class="onset-index">06</span>
+          <img src="assets/asset-19.jpg" width="1080" height="1919" loading="lazy" decoding="async"
+               alt="Black-and-white photo of Connor adjusting a studio light on a stand on set" />
+        </button>
+        <button class="onset-item" type="button" data-onset-photo aria-label="View larger: Connor behind a camera on set">
+          <span class="onset-index">07</span>
+          <img src="assets/asset-20.jpg" width="1080" height="1436" loading="lazy" decoding="async"
+               alt="Black-and-white photo of Connor behind a camera on set with another crew member beside him" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="onset-lightbox" aria-label="On Set photo viewer">
+    <div class="lightbox-stage" id="lightbox-stage">
+      <div class="lightbox-frame">
+        <img class="lightbox-img" id="lightbox-img" src="assets/asset-3.jpg"
+             alt="Connor seated beside a cinema camera on set at an indoor sports shoot, with players and haze under a bright light behind him" />
+      </div>
+      <div class="lightbox-bar">
+        <button class="lightbox-btn" type="button" id="lightbox-prev" aria-label="Previous photo">&#8592;</button>
+        <span class="lightbox-count" id="lightbox-count" aria-live="polite"></span>
+        <button class="lightbox-btn" type="button" id="lightbox-next" aria-label="Next photo">&#8594;</button>
+        <button class="lightbox-btn" type="button" id="lightbox-close">Close</button>
+      </div>
+    </div>
+  </dialog>
 
   <!-- Documentary -->
   <section id="documentary" aria-labelledby="documentary-heading">
@@ -715,6 +827,66 @@
       }, { threshold: 0.05 });
       loops.forEach(function (video) { observer.observe(video); });
     }
+  })();
+
+  // On Set gallery lightbox: tap/click to view larger, prev/next, keyboard, swipe.
+  (function () {
+    var items = Array.prototype.slice.call(document.querySelectorAll("[data-onset-photo]"));
+    var dialog = document.getElementById("onset-lightbox");
+    if (!items.length || !dialog || typeof dialog.showModal !== "function") return;
+    var img = document.getElementById("lightbox-img");
+    var count = document.getElementById("lightbox-count");
+    var stage = document.getElementById("lightbox-stage");
+    var current = 0;
+    var lastFocus = null;
+
+    function show(index) {
+      current = (index + items.length) % items.length;
+      var source = items[current].querySelector("img");
+      img.src = source.currentSrc || source.src;
+      img.alt = source.alt;
+      count.textContent = (current + 1) + " / " + items.length;
+      // Warm the neighbours so prev/next feels instant.
+      [current - 1, current + 1].forEach(function (i) {
+        var neighbour = items[(i + items.length) % items.length].querySelector("img");
+        var preload = new Image();
+        preload.src = neighbour.currentSrc || neighbour.src;
+      });
+    }
+    function open(index, trigger) {
+      lastFocus = trigger;
+      show(index);
+      dialog.showModal();
+      document.getElementById("lightbox-close").focus();
+    }
+    items.forEach(function (item, index) {
+      item.addEventListener("click", function () { open(index, item); });
+    });
+    document.getElementById("lightbox-prev").addEventListener("click", function () { show(current - 1); });
+    document.getElementById("lightbox-next").addEventListener("click", function () { show(current + 1); });
+    document.getElementById("lightbox-close").addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") { event.preventDefault(); show(current - 1); }
+      if (event.key === "ArrowRight") { event.preventDefault(); show(current + 1); }
+    });
+    // Clicking the backdrop area (outside the photo and controls) closes.
+    stage.addEventListener("click", function (event) {
+      if (event.target === stage) dialog.close();
+    });
+    var touchX = null;
+    stage.addEventListener("touchstart", function (event) {
+      touchX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    stage.addEventListener("touchend", function (event) {
+      if (touchX === null) return;
+      var dx = event.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) < 48) return;
+      show(dx < 0 ? current + 1 : current - 1);
+    }, { passive: true });
+    dialog.addEventListener("close", function () {
+      if (lastFocus) lastFocus.focus();
+    });
   })();
 
   // Only one Selected Work clip plays at a time.
