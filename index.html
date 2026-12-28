@@ -133,6 +133,7 @@
   .btn-solid{background:var(--red);border-color:var(--red);color:#fff}
   .btn-solid:hover{background:#b91c28;border-color:#b91c28}
   .btn .play{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent;flex:none}
+  .btn .dl{width:15px;height:15px;flex:none}
   .hero-meta{
     display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:52px;padding-top:20px;
     border-top:1px solid var(--line);
@@ -317,16 +318,25 @@
     border-bottom:2px solid var(--red);padding:6px 0 10px;word-break:break-all;
   }
   .contact-email:hover{color:var(--red-bright)}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
   .contact-rows{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:40px;
     font-family:var(--mono);font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
   .contact-rows strong{display:block;color:var(--ink);font-weight:500;margin-top:4px;font-size:14px}
 
   footer{border-top:1px solid var(--line);padding:28px 0 40px}
-  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 28px;
     font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
+  .footer-resume{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 2px;
+    color:var(--muted);text-decoration:none;
+    border-bottom:1px solid var(--line-strong);
+    transition:color .18s ease,border-color .18s ease;
+  }
+  .footer-resume:hover{color:var(--ink);border-bottom-color:var(--red)}
+  .footer-resume .dl{width:13px;height:13px;flex:none}
 
   @media print{
-    .nav,.hero-actions,.embed,.work-grid,.lowlight-frame{display:none!important}
+    .nav,.hero-actions,.contact-actions,.footer-resume,.embed,.work-grid,.lowlight-frame{display:none!important}
     body{background:#fff;color:#111}
     .hero-media{display:none}
     .hero-inner{padding:24px 0}
@@ -370,6 +380,7 @@
       <div class="hero-actions">
         <a class="btn btn-solid" href="#work"><span class="play" aria-hidden="true"></span> Watch the work</a>
         <a class="btn" href="mailto:connoraryfilm@gmail.com">connoraryfilm@gmail.com</a>
+        <a class="btn" href="assets/connor-ary-resume.pdf" download="Connor-Ary-Resume.pdf"><svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg> Download Resume (PDF)</a>
       </div>
       <div class="hero-meta">
         <span>Based<strong>Orlando, Florida</strong></span>
@@ -393,9 +404,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">01</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-4.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-5.jpg"
                    aria-label="Eyes locked before every snap — sports commercial clip, 19 seconds">
-              <source src="assets/asset-5.mp4" type="video/mp4" />
+              <source src="assets/asset-6.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -407,9 +418,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">02</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-6.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-7.jpg"
                    aria-label="Hands down, lights on — sports commercial clip, 22 seconds">
-              <source src="assets/asset-7.mp4" type="video/mp4" />
+              <source src="assets/asset-8.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -421,9 +432,9 @@
         <figure class="clip">
           <div class="clip-frame">
             <span class="clip-index">03</span>
-            <video controls playsinline preload="metadata" poster="assets/asset-8.jpg"
+            <video controls playsinline preload="metadata" poster="assets/asset-9.jpg"
                    aria-label="Inside the grade — a look inside the grade on the sports commercial, 15 seconds">
-              <source src="assets/asset-9.mp4" type="video/mp4" />
+              <source src="assets/asset-10.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption>
@@ -460,11 +471,11 @@
         </div>
         <figure class="lowlight-figure">
           <div class="lowlight-frame">
-            <img class="lowlight-poster" src="assets/asset-10.jpg" alt="" aria-hidden="true" />
+            <img class="lowlight-poster" src="assets/asset-11.jpg" alt="" aria-hidden="true" />
             <video id="lowlight-loop" autoplay muted loop playsinline preload="auto"
-                   poster="assets/asset-11.jpg" tabindex="-1" disablepictureinpicture
+                   poster="assets/asset-12.jpg" tabindex="-1" disablepictureinpicture
                    aria-label="Blue Light Testing — horizontal low-light reel, 15 seconds">
-              <source src="assets/asset-12.mp4" type="video/mp4" />
+              <source src="assets/asset-13.mp4" type="video/mp4" />
             </video>
           </div>
           <figcaption class="lowlight-caption">Blue Light Testing</figcaption>
@@ -587,7 +598,7 @@
       </div>
       <div class="about-grid">
         <figure class="portrait">
-          <img src="assets/asset-13.jpg" width="1440" height="1920" loading="lazy"
+          <img src="assets/asset-14.jpg" width="1440" height="1920" loading="lazy"
                alt="Portrait of Connor Ary wearing a red cap and glasses against a black background" />
           <figcaption>Photo: <a href="https://www.instagram.com/manticore.media" target="_blank" rel="noopener">@manticore.media</a></figcaption>
         </figure>
@@ -623,6 +634,9 @@
       <h2 id="contact-heading">Crew up.</h2>
       <p>Booking camera operator and assistant camera work for film, television, and commercial productions. Based in Orlando, Florida — available for productions nationwide.</p>
       <a class="contact-email" href="mailto:connoraryfilm@gmail.com">connoraryfilm@gmail.com</a>
+      <div class="contact-actions">
+        <a class="btn btn-solid" href="assets/connor-ary-resume.pdf" download="Connor-Ary-Resume.pdf"><svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg> Download Resume (PDF)</a>
+      </div>
       <div class="contact-rows">
         <span>Instagram<strong>@connor_ary</strong></span>
         <span>Based<strong>Orlando, Florida</strong></span>
@@ -636,6 +650,7 @@
 <footer>
   <div class="wrap footer-inner">
     <span>Connor Ary — Camera Operator / Assistant Camera</span>
+    <a class="footer-resume" href="assets/connor-ary-resume.pdf" download="Connor-Ary-Resume.pdf"><svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg> Download Resume (PDF)</a>
     <span>Orlando, FL · Sony · RED · DJI · ARRI · Cinema lenses</span>
   </div>
 </footer>
