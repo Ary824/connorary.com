@@ -299,7 +299,12 @@
   }
   .system-row:last-child{border-bottom:1px solid var(--line)}
   .system-name{font-family:var(--display);font-weight:500;font-size:30px;letter-spacing:.05em;text-transform:uppercase;line-height:1}
-  .system-note{color:var(--muted);font-size:14.5px;text-align:right}
+  .system-detail{text-align:right;min-width:0}
+  .system-models{
+    display:block;font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;
+    color:var(--ink);line-height:1.65;margin-bottom:7px;
+  }
+  .system-note{display:block;color:var(--muted);font-size:14.5px;text-align:right}
   .skill-line{margin:26px 0 0;color:var(--muted);font-size:16px}
   .skill-line strong{color:var(--ink);font-weight:600}
 
@@ -609,19 +614,31 @@
           <h3>Camera systems</h3>
           <div class="system-row">
             <span class="system-name">Sony</span>
-            <span class="system-note">Very knowledgeable with the<br />Sony ecosystem &amp; lens lineup,<br />and cinema lenses</span>
+            <span class="system-detail">
+              <span class="system-models">Sony FX3<br />Sony FX6</span>
+              <span class="system-note">Very knowledgeable with the<br />Sony ecosystem &amp; lens lineup,<br />and cinema lenses</span>
+            </span>
           </div>
           <div class="system-row">
             <span class="system-name">RED</span>
-            <span class="system-note">Very knowledgeable with the<br />RED ecosystem &amp; lens lineup,<br />and cinema lenses</span>
+            <span class="system-detail">
+              <span class="system-models">RED KOMODO<br />RED V-RAPTOR XL</span>
+              <span class="system-note">Very knowledgeable with the<br />RED ecosystem &amp; lens lineup,<br />and cinema lenses</span>
+            </span>
           </div>
           <div class="system-row">
             <span class="system-name">DJI</span>
-            <span class="system-note">Very knowledgeable with the<br />DJI ecosystem</span>
+            <span class="system-detail">
+              <span class="system-models">DJI Air 3S (drone)</span>
+              <span class="system-note">Very knowledgeable with the<br />DJI ecosystem</span>
+            </span>
           </div>
           <div class="system-row">
             <span class="system-name">ARRI</span>
-            <span class="system-note">Very knowledgeable with the<br />ARRI ecosystem</span>
+            <span class="system-detail">
+              <span class="system-models">ARRI ALEXA Mini LF</span>
+              <span class="system-note">Very knowledgeable with the<br />ARRI ecosystem</span>
+            </span>
           </div>
         </div>
       </div>
