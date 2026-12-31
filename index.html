@@ -114,16 +114,14 @@
       rgba(10,10,11,.08);
   }
   @media (max-width:759px){
-    /* Mobile: show the montage as a full 16:9 band at the top instead of
-       cropping it into a portrait slice; hero copy sits below it. */
-    .hero-media{inset:0 0 auto 0;height:56.25vw}
-    .hero-media img,.hero-media video{object-position:50% 50%}
+    .hero-media img,.hero-media video{object-position:50% 30%}
     .hero-media::after{
       background:
-        linear-gradient(0deg,var(--bg) 0%,rgba(10,10,11,0) 32%),
-        linear-gradient(180deg,rgba(10,10,11,.35) 0%,rgba(10,10,11,0) 30%);
+        linear-gradient(90deg,rgba(10,10,11,.62) 0%,rgba(10,10,11,.42) 55%,rgba(10,10,11,.24) 100%),
+        linear-gradient(0deg,var(--bg) 0%,rgba(10,10,11,.14) 45%,rgba(10,10,11,0) 70%),
+        linear-gradient(180deg,rgba(10,10,11,.45) 0%,rgba(10,10,11,0) 26%),
+        rgba(10,10,11,.08);
     }
-    .hero-inner{padding-top:calc(56.25vw + 28px)}
   }
   .hero-inner{position:relative;padding:76px 0 64px}
   @media (min-width:760px){.hero-inner{padding:118px 0 96px}}
@@ -137,7 +135,7 @@
     border:1px solid var(--line-strong);
     box-shadow:10px 10px 0 rgba(216,35,47,.85),0 30px 80px rgba(0,0,0,.55);
   }
-  @media (max-width:759px){.hero-inner{padding-top:calc(56.25vw + 28px)}}
+  @media (max-width:759px){.hero-inner{padding-top:44px}}
   @media (min-width:1024px){
     .hero-grid{grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start}
     .hero-text{order:1}
